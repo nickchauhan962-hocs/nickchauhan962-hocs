@@ -1,3 +1,12 @@
+<p align="center">
+  <img
+    src="assets/AI%20Product%20Builder%20Workspace.png"
+    alt="Nick Chauhan | AI Product Builder"
+    width="100%"
+  />
+</p>
+
+
 # Hey, I'm Nick Chauhan 👋
 
 ### AI Product Builder | Curious Technologist | Independent Builder
