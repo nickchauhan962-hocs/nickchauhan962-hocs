@@ -76,7 +76,7 @@ I'm not interested in building projects just to fill a GitHub profile. I want to
 I'm always interested in connecting with fellow builders, developers, designers, AI enthusiasts, and people who enjoy turning ideas into reality.
 
 - 🌐 Website: [niketchauhan.com]([https://niketchauhan.com](https://www.niketchauhan.com/))
-- 💼 LinkedIn: [Connect with me][(https://www.linkedin.com/in/niketchauhan/)](https://www.linkedin.com/in/niket-chauhan-535543250/)
+- 💼 LinkedIn: (https://www.linkedin.com/in/niket-chauhan-535543250/)
 - 🐙 GitHub: [Explore my repositories](https://github.com/nickchauhan962-hocs)
 
 ---
