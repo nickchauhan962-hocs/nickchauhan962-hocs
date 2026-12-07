@@ -26,7 +26,6 @@ I'm continuously learning, experimenting, and building. I believe the best way t
 - 🤖 Artificial Intelligence and Generative AI
 - 🧠 AI Agents and Autonomous Systems
 - 🛠️ AI-Assisted Software Development
-- 💻 Full-Stack Application Development
 - 🔗 API Integrations and Workflow Automation
 - 🏗️ AI-Powered Product Architecture
 - 🔍 Retrieval-Augmented Generation (RAG)
