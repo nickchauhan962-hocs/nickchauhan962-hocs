@@ -31,20 +31,6 @@ I'm continuously learning, experimenting, and building. I believe the best way t
 - 🔍 Retrieval-Augmented Generation (RAG)
 - 💡 Turning ideas into practical software products
 
-## 🧪 Selected Projects
-
-A few projects from my building journey:
-
-| Project | Description |
-|---|---|
-| [A.E.G.I.S AI](https://github.com/nickchauhan962-hocs/a.e.g.i.s-ai) | An AI-focused project |
-| [Nick Portal](https://github.com/nickchauhan962-hocs/nick-portal) | My personal digital space |
-| [RCM Sentinel](https://github.com/nickchauhan962-hocs/rcm-sentinel) | A project exploring healthcare technology |
-| [Nick Chauhan Portfolio](https://github.com/nickchauhan962-hocs/nick-chauhan-portfolio) | My personal portfolio |
-| [HNI Roadmap](https://github.com/nickchauhan962-hocs/hni-roadmap) | An ongoing development project |
-
-*Projects evolve as I learn, experiment, and build.*
-
 ## 🧰 Technologies & Tools
 
 **Development & Programming**
